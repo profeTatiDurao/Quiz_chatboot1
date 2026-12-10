@@ -487,13 +487,13 @@
 
         <form id="quizForm" onsubmit="return false;">
 
-            <!-- Pergunta 1 -->
+            <!-- Pergunta 1 (Correta: D) -->
             <div class="pergunta" id="q1box">
                 <p class="enunciado">1) ✂️ Na Etapa 1, o código usa <code>pattern_word = nltk.word_tokenize(pattern)</code> para cada frase de exemplo. O que a função <code>word_tokenize()</code> faz com uma frase?</p>
-                <label class="opcao"><input type="radio" name="q1" value="a"> Divide a frase em uma lista de partes menores (tokens), separando palavras individuais e sinais de pontuação.</label>
-                <label class="opcao"><input type="radio" name="q1" value="b"> Traduz automaticamente todas as frases do arquivo <code>intents.json</code> para o idioma inglês.</label>
-                <label class="opcao"><input type="radio" name="q1" value="c"> Apaga o arquivo <code>intents.json</code> do disco logo após ler a primeira categoria.</label>
-                <label class="opcao"><input type="radio" name="q1" value="d"> Criptografa as mensagens com senha antes de exibi-las no terminal.</label>
+                <label class="opcao"><input type="radio" name="q1" value="a"> Traduz automaticamente todas as frases do arquivo <code>intents.json</code> para o idioma inglês.</label>
+                <label class="opcao"><input type="radio" name="q1" value="b"> Apaga o arquivo <code>intents.json</code> do disco logo após ler a primeira categoria.</label>
+                <label class="opcao"><input type="radio" name="q1" value="c"> Criptografa as mensagens com senha antes de exibi-las no terminal.</label>
+                <label class="opcao"><input type="radio" name="q1" value="d"> Divide a frase em uma lista de partes menores (tokens), separando palavras individuais e sinais de pontuação.</label>
             </div>
 
             <!-- Pergunta 2 (Desafio de Código) -->
@@ -511,21 +511,21 @@
                 </div>
             </div>
 
-            <!-- Pergunta 3 -->
+            <!-- Pergunta 3 (Correta: B) -->
             <div class="pergunta" id="q3box">
                 <p class="enunciado">3) 🚫 O script define <code>ignore_words = ['?', '!', ',', '.', "'s", "'m"]</code> e verifica <code>if word not in ignore_words:</code>. Qual é o objetivo dessa lista?</p>
-                <label class="opcao"><input type="radio" name="q3" value="a"> Filtrar pontuações e contrações que não carregam significado principal, evitando que poluam o vocabulário do chatbot.</label>
-                <label class="opcao"><input type="radio" name="q3" value="b"> Garantir que o chatbot responda apenas frases que contenham pontos de exclamação.</label>
+                <label class="opcao"><input type="radio" name="q3" value="a"> Garantir que o chatbot responda apenas frases que contenham pontos de exclamação.</label>
+                <label class="opcao"><input type="radio" name="q3" value="b"> Filtrar pontuações e contrações que não carregam significado principal, evitando que poluam o vocabulário do chatbot.</label>
                 <label class="opcao"><input type="radio" name="q3" value="c"> Transformar todas as vogais das palavras em sinais de interrogação.</label>
                 <label class="opcao"><input type="radio" name="q3" value="d"> Impedir que o Python leia arquivos <code>.json</code> com mais de 6 linhas.</label>
             </div>
 
-            <!-- Pergunta 4 -->
+            <!-- Pergunta 4 (Correta: C) -->
             <div class="pergunta" id="q4box">
                 <p class="enunciado">4) 🧹 Na função <code>create_bot_corpus</code>, o código executa <code>stem_words = sorted(list(set(stem_words)))</code>. Por que <code>set()</code> e <code>sorted()</code> são usados juntos nessa linha?</p>
-                <label class="opcao"><input type="radio" name="q4" value="a"> <code>set()</code> elimina palavras duplicadas e <code>sorted()</code> organiza o vocabulário único em ordem alfabética consistente.</label>
-                <label class="opcao"><input type="radio" name="q4" value="b"> <code>set()</code> embaralha as palavras aleatoriamente e <code>sorted()</code> apaga metade da lista.</label>
-                <label class="opcao"><input type="radio" name="q4" value="c"> Convertem todas as palavras em números decimais para calcular a média aritmética.</label>
+                <label class="opcao"><input type="radio" name="q4" value="a"> <code>set()</code> embaralha as palavras aleatoriamente e <code>sorted()</code> apaga metade da lista.</label>
+                <label class="opcao"><input type="radio" name="q4" value="b"> Convertem todas as palavras em números decimais para calcular a média aritmética.</label>
+                <label class="opcao"><input type="radio" name="q4" value="c"> <code>set()</code> elimina palavras duplicadas e <code>sorted()</code> organiza o vocabulário único em ordem alfabética consistente.</label>
                 <label class="opcao"><input type="radio" name="q4" value="d"> Servem apenas para imprimir o texto em vermelho no terminal do VS Code.</label>
             </div>
 
@@ -542,13 +542,13 @@
                 </div>
             </div>
 
-            <!-- Pergunta 6 -->
+            <!-- Pergunta 6 (Correta: D) -->
             <div class="pergunta" id="q6box">
                 <p class="enunciado">6) 🏷️ Durante o loop sobre <code>intents['intents']</code>, o código guarda tuplas com <code>word_tags_list.append((pattern_word, intent['tag']))</code>. Por que cada frase tokenizada precisa ficar associada à sua <code>tag</code>?</p>
-                <label class="opcao"><input type="radio" name="q6" value="a"> Para que, na etapa de treinamento da IA, o modelo saiba a qual categoria (intenção) cada conjunto de palavras pertence.</label>
-                <label class="opcao"><input type="radio" name="q6" value="b"> Porque o Python não permite criar listas sem usar parênteses duplos.</label>
-                <label class="opcao"><input type="radio" name="q6" value="c"> Para apagar o nome das categorias antes de salvar o arquivo <code>classes.pkl</code>.</label>
-                <label class="opcao"><input type="radio" name="q6" value="d"> Porque o <code>nltk.download('punkt')</code> só funciona se houver tuplas no código.</label>
+                <label class="opcao"><input type="radio" name="q6" value="a"> Porque o Python não permite criar listas sem usar parênteses duplos.</label>
+                <label class="opcao"><input type="radio" name="q6" value="b"> Para apagar o nome das categorias antes de salvar o arquivo <code>classes.pkl</code>.</label>
+                <label class="opcao"><input type="radio" name="q6" value="c"> Porque o <code>nltk.download('punkt')</code> só funciona se houver tuplas no código.</label>
+                <label class="opcao"><input type="radio" name="q6" value="d"> Para que, na etapa de treinamento da IA, o modelo saiba a qual categoria (intenção) cada conjunto de palavras pertence.</label>
             </div>
 
             <div class="actions">
@@ -562,6 +562,21 @@
     </div>
 
     <script>
+        function embaralharAlternativas() {
+            document.querySelectorAll(".pergunta").forEach(box => {
+                const opcoes = Array.from(box.querySelectorAll("label.opcao"));
+                if (opcoes.length > 1) {
+                    for (let i = opcoes.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]];
+                    }
+                    opcoes.forEach(op => box.appendChild(op));
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", embaralharAlternativas);
+
         function atualizarTelemetria() {
             const feitas = [
                 !!document.querySelector('input[name="q1"]:checked'),
@@ -583,12 +598,12 @@
 
         function corrigir() {
             const gabarito = {
-                q1: { tipo: "radio", resposta: "a", display: "a" },
+                q1: { tipo: "radio", resposta: "d", display: "d" },
                 q2: { tipo: "text",  resposta: "stem", display: "stem" },
-                q3: { tipo: "radio", resposta: "a", display: "a" },
-                q4: { tipo: "radio", resposta: "a", display: "a" },
+                q3: { tipo: "radio", resposta: "b", display: "b" },
+                q4: { tipo: "radio", resposta: "c", display: "c" },
                 q5: { tipo: "text",  resposta: "dump", display: "dump" },
-                q6: { tipo: "radio", resposta: "a", display: "a" }
+                q6: { tipo: "radio", resposta: "d", display: "d" }
             };
 
             let pontos = 0;
